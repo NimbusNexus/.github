@@ -1,0 +1,30 @@
+# Org-wide issue-creation config. Inherits to every repo that doesn't
+# ship its own .github/ISSUE_TEMPLATE/config.yml.
+#
+# What this does:
+#   - blank_issues_enabled: false — forces issue creators to pick from
+#     the per-repo templates rather than file a blank "untitled" issue.
+#     Cuts down on low-quality "doesn't work" reports.
+#   - contact_links — adds non-issue routing in the issue chooser so
+#     people who want product support / security disclosure / general
+#     help end up in the right place rather than filing a GitHub issue
+#     that we'd have to redirect.
+
+blank_issues_enabled: false
+
+contact_links:
+  - name: 🐛 Product support
+    url: https://nimbusnexus.net/contact/support
+    about: For issues with NimbusNexus the product (your VMs, databases, storage, billing). GitHub issues here are for repo content, not for product support.
+
+  - name: 🔒 Security disclosure
+    url: https://nimbusnexus.net/contact/security
+    about: Found a security vulnerability? Use the disclosure form — acknowledged within 24 hours, PGP-encrypted if you want. Do NOT file a public issue.
+
+  - name: 📚 Documentation
+    url: https://nimbusnexus.net/docs
+    about: Looking for how to use the API? The docs cover the canonical surface.
+
+  - name: 💬 Sales
+    url: https://nimbusnexus.net/contact/sales
+    about: Talk to sales about enterprise needs, custom quotas, or volume pricing.
